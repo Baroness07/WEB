@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="game-container">
+        <div class="board" id="board">
+            <div class="tile" data-row="0" data-col="0">1</div>
+            <div class="tile" data-row="0" data-col="1">2</div>
+            <div class="tile" data-row="0" data-col="2">3</div>
+            <div class="tile" data-row="0" data-col="3">4</div>
+
+            <div class="tile" data-row="1" data-col="0">5</div>
+            <div class="tile" data-row="1" data-col="1">6</div>
+            <div class="tile" data-row="1" data-col="2">7</div>
+            <div class="tile" data-row="1" data-col="3">8</div>
+
+            <div class="tile" data-row="2" data-col="0">9</div>
+            <div class="tile" data-row="2" data-col="1">10</div>
+            <div class="tile" data-row="2" data-col="2">11</div>
+            <div class="tile" data-row="2" data-col="3">12</div>
+            
+            <div class="tile" data-row="3" data-col="0">13</div>
+            <div class="tile" data-row="3" data-col="1">14</div>
+            <div class="tile" data-row="3" data-col="2">15</div>
+            <div class="tile empty" data-row="3" data-col="3"></div>
+        </div>
+        <div class="info-panel">
+            <div class="win-message" id="win-message" style="display: none;">ПОБЕДА!</div>
+            <div class="btn" id="btn">ПЕРЕМЕШАТЬ</div>
+        </div>
+        
+    </div>
+    
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="main.js"></script>
+</body>
+</html>
